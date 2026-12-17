@@ -1,0 +1,33 @@
+Mahojin — переносимая версия
+============================
+
+1. Распакуйте архив в любую папку (например C:\mahojin).
+2. Запустите install.bat — один раз установит Python-зависимости.
+3. Запуск:
+   - start.bat          — check-in (основной режим)
+   - start_report.bat   — отчёт по аккаунтам
+   - start_db.bat       — меню базы данных
+
+Папку можно переносить на другой ПК — пути внутри проекта, не привязаны к диску.
+
+Настройка
+---------
+- config.yaml       — API, captcha, telegram
+- data/wallets.txt  — кошельки (по одному на строку)
+- data/proxies.txt  — прокси
+- data/sessions/    — cookies после входа в браузере
+
+Пароль БД
+---------
+Если включено шифрование — при первом запуске введите пароль.
+Тот же пароль + файл data/.mahojin_salt нужны на новом ПК (они в архиве).
+
+Требования
+----------
+- Windows 10/11
+- Python 3.10+ (https://www.python.org/downloads/, галочка Add to PATH)
+
+Дополнительно
+-------------
+  .venv\Scripts\python.exe import_har.py file.har --account-id 1
+  .venv\Scripts\python.exe check_account.py --account-id 1

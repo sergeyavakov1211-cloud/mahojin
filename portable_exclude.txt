@@ -1,0 +1,8 @@
+# Portable archive — exclude dev artifacts and local venv
+__pycache__/
+*.pyc
+.venv/
+.git/
+*.zip
+build_portable.ps1
+.env

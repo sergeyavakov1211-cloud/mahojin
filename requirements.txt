@@ -1,0 +1,8 @@
+curl-cffi>=0.7.0
+SQLAlchemy>=2.0.0
+PyYAML>=6.0
+tenacity>=8.2.0
+eth-account>=0.11.0
+siwe>=4.0.0
+python-dotenv>=1.0.0
+cryptography>=42.0.0
